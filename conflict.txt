@@ -1,1 +1,2 @@
 Changed by main branch
+Changed by conflict branch
